@@ -2,6 +2,12 @@
 GISMA University Management Database using MySQL
 Database Tables
 
+## Project Links
+
+**GitHub Repository:** https://github.com/zainqkhan75-png/GISMA-University-Management-Database
+
+**Presentation Video:** (https://youtu.be/MfMZksoHiPg?si=qszXThcjikhQuZVx)
+
 The database contains five tables:
 
 Departments: Stores department information.
