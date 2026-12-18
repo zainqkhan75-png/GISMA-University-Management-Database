@@ -8,6 +8,10 @@ Database Tables
 
 **Presentation Video:** (https://youtu.be/MfMZksoHiPg?si=qszXThcjikhQuZVx)
 
+STUDENT NAME: ZAIN QAYYUM KHAN 
+STUDENT ID: GH1051744
+
+
 The database contains five tables:
 
 Departments: Stores department information.
